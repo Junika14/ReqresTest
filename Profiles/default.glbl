@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GlobalVariableEntities>
+   <description></description>
+   <name>default</name>
+   <tag></tag>
+   <defaultProfile>true</defaultProfile>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'https://reqres.in'</initValue>
+      <name>baseUrl</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>''</initValue>
+      <name>userEmail</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'application/json, text/plain, */*'</initValue>
+      <name>hAccept</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'en-US,en;q=0.9,id;q=0.8'</initValue>
+      <name>hAcceptLang</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'https://reqres.in'</initValue>
+      <name>hOrigin</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'https://reqres.in/'</initValue>
+      <name>hReferer</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36'</initValue>
+      <name>hUserAgent</name>
+   </GlobalVariableEntity>
+   <GlobalVariableEntity>
+      <description></description>
+      <initValue>'__stripe_mid=228ba128-6e22-426c-825c-dd623e1d73c3eab99d; _gid=GA1.2.1838787989.1767016970; _ga=GA1.1.836616443.1759849324; _ga_WSM10MMEKC=GS2.2.s1767019042$o3$g0$t1767019042$j60$l0$h0; _ga_CESXN06JTW=GS2.1.s1767021548$o4$g0$t1767021548$j60$l0$h0; cf_clearance=PP0Bd_NgU4RUDL2hHnCNBOAOezsq1SSLCrWY.kE3biI-1767085647-1.2.1.1-0bxZTKXN3FEDhQ.f2g79SFkXRclmAJstJNB_eexGcTAkFuqzxhEE3DGCPntd3gJ_Cpr0cfVeXRzBGs7xyREJegT.JL4MrX2qUNQMzhq_8e_dYjm7YyuVkZkunxuvBekUCqN3_kDqnOqQPLuMVGrgV.Q7p0K8U8XFO4w8CIDnobRTIBIsT7aFH.PttipeGVkomtUznoAZRPWlZhMXzNUzQRxzTlee1_FMkPpfXlNdjjs'</initValue>
+      <name>cfCookie</name>
+   </GlobalVariableEntity>
+</GlobalVariableEntities>
